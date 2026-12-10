@@ -4,23 +4,23 @@
   "note": "Not affiliated with the Tor Project. Listing exits is not a statement about Tor; block or allow at your own discretion."
  },
  "checks": {
-  "added_since_last_run": 8,
+  "added_since_last_run": 10,
   "addresses_without_country": 0,
-  "bulk_list_ips": 1321,
+  "bulk_list_ips": 1317,
   "dropped_no_policy_v4": 0,
   "dropped_no_policy_v6": 61,
-  "dropped_not_running": 141,
+  "dropped_not_running": 147,
   "dropped_reject_all_v4": 31,
   "dropped_reject_all_v6": 0,
-  "in_bulk_not_onionoo": 54,
-  "in_onionoo_not_bulk": 9,
-  "relays_exit_flag": 2994,
+  "in_bulk_not_onionoo": 53,
+  "in_onionoo_not_bulk": 10,
+  "relays_exit_flag": 2996,
   "relays_reject_all_v4": 31,
   "relays_reject_all_v6": 0,
-  "relays_running": 2852,
+  "relays_running": 2850,
   "relays_without_v4_policy_summary": 0,
-  "relays_without_v6_policy_summary": 393,
-  "removed_since_last_run": 17
+  "relays_without_v6_policy_summary": 391,
+  "removed_since_last_run": 12
  },
  "counts": {
   "by_country": {
@@ -30,19 +30,20 @@
    "az": 1,
    "ba": 3,
    "be": 1,
-   "bg": 17,
-   "ca": 6,
+   "bg": 16,
+   "ca": 5,
    "ch": 25,
    "cl": 4,
    "cr": 2,
+   "cy": 2,
    "cz": 13,
-   "de": 424,
+   "de": 423,
    "dk": 30,
    "ee": 1,
    "es": 3,
    "eu": 2,
    "fi": 18,
-   "fr": 31,
+   "fr": 30,
    "gb": 13,
    "hk": 12,
    "hr": 5,
@@ -51,63 +52,63 @@
    "il": 1,
    "in": 1,
    "is": 19,
-   "it": 22,
+   "it": 20,
    "jp": 2,
    "kr": 2,
    "lt": 5,
    "lu": 27,
-   "md": 11,
+   "md": 9,
    "mx": 2,
    "my": 5,
-   "nl": 305,
-   "no": 21,
+   "nl": 303,
+   "no": 22,
    "nz": 2,
    "pe": 2,
    "pl": 9,
    "ro": 30,
    "rs": 8,
    "sc": 3,
-   "se": 66,
+   "se": 64,
    "sg": 11,
    "tr": 3,
    "tw": 4,
    "ua": 18,
-   "us": 923,
+   "us": 930,
    "vg": 2,
    "vn": 3,
-   "za": 12
+   "za": 11
   },
-  "countries": 52,
-  "csv_rows": 2194,
-  "ipv4": 1276,
-  "ipv6": 918,
+  "countries": 53,
+  "csv_rows": 2191,
+  "ipv4": 1274,
+  "ipv6": 917,
   "top_countries": [
    [
     "us",
-    923
+    930
    ],
    [
     "de",
-    424
+    423
    ],
    [
     "nl",
-    305
+    303
    ],
    [
     "se",
-    66
+    64
    ],
    [
     "at",
     34
    ],
    [
-    "fr",
-    31
+    "dk",
+    30
    ],
    [
-    "dk",
+    "fr",
     30
    ],
    [
@@ -124,14 +125,14 @@
    ]
   ]
  },
- "duration_s": 1.7,
- "generated": 1796835272,
+ "duration_s": 1.0,
+ "generated": 1796927093,
  "sources": {
   "bulk": {
    "url": "https://check.torproject.org/torbulkexitlist"
   },
   "onionoo": {
-   "relays_published": "2026-12-09 15:00:00",
+   "relays_published": "2026-12-10 17:00:00",
    "url": "https://onionoo.torproject.org/details?type=relay&flag=Exit"
   }
  },
