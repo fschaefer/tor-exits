@@ -6,18 +6,18 @@
  "checks": {
   "added_since_last_run": 6,
   "addresses_without_country": 0,
-  "bulk_list_ips": 1351,
+  "bulk_list_ips": 1347,
   "dropped_no_policy_v4": 0,
   "dropped_no_policy_v6": 60,
   "dropped_not_running": 150,
   "dropped_reject_all_v4": 1,
   "dropped_reject_all_v6": 0,
-  "in_bulk_not_onionoo": 16,
+  "in_bulk_not_onionoo": 12,
   "in_onionoo_not_bulk": 11,
   "relays_exit_flag": 3175,
   "relays_reject_all_v4": 1,
   "relays_reject_all_v6": 0,
-  "relays_running": 3033,
+  "relays_running": 3032,
   "relays_without_v4_policy_summary": 0,
   "relays_without_v6_policy_summary": 359,
   "removed_since_last_run": 6
@@ -31,25 +31,26 @@
    "be": 1,
    "bg": 16,
    "ca": 6,
-   "ch": 52,
+   "ch": 51,
    "cl": 4,
    "cr": 2,
+   "cy": 2,
    "cz": 13,
-   "de": 421,
+   "de": 420,
    "dk": 30,
    "ee": 2,
    "es": 2,
-   "fi": 20,
+   "fi": 21,
    "fr": 29,
    "gb": 12,
-   "hk": 14,
+   "hk": 12,
    "hr": 5,
    "hu": 19,
    "id": 7,
    "il": 1,
    "is": 17,
    "it": 22,
-   "jp": 2,
+   "jp": 3,
    "kr": 2,
    "lt": 5,
    "lu": 1,
@@ -70,23 +71,23 @@
    "tr": 3,
    "tw": 6,
    "ua": 18,
-   "us": 1003,
+   "us": 1002,
    "vg": 2,
    "vn": 3,
    "za": 13
   },
-  "countries": 50,
-  "csv_rows": 2339,
+  "countries": 51,
+  "csv_rows": 2338,
   "ipv4": 1346,
-  "ipv6": 993,
+  "ipv6": 992,
   "top_countries": [
    [
     "us",
-    1003
+    1002
    ],
    [
     "de",
-    421
+    420
    ],
    [
     "nl",
@@ -102,7 +103,7 @@
    ],
    [
     "ch",
-    52
+    51
    ],
    [
     "ro",
@@ -122,14 +123,14 @@
    ]
   ]
  },
- "duration_s": 1.0,
- "generated": 1797758928,
+ "duration_s": 1.2,
+ "generated": 1797849869,
  "sources": {
   "bulk": {
    "url": "https://check.torproject.org/torbulkexitlist"
   },
   "onionoo": {
-   "relays_published": "2026-12-20 08:00:00",
+   "relays_published": "2026-12-21 09:00:00",
    "url": "https://onionoo.torproject.org/details?type=relay&flag=Exit"
   }
  },
